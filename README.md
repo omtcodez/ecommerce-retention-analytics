@@ -5,8 +5,7 @@
 ![ML](https://img.shields.io/badge/XGBoost-SHAP-green)
 ![BI](https://img.shields.io/badge/Looker%20Studio-Live%20Dashboard-orange)
 
-> **[View Live Interactive Looker Studio Dashboard]([https://datastudio.google.com/reporting/b5a89290-7286-42b3-8193-e4c51ac27a06])**
-
+> **[View Live Interactive Looker Studio Dashboard](https://datastudio.google.com/reporting/b5a89290-7286-42b3-8193-e4c51ac27a06)**
 ---
 
 ## Executive Summary
